@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <title>Titre de la page</title>
+    <style>
+        body,html{
+            padding:0;
+            margin:0;
+        }
+        body{
+            
+        }
+     header{
+         color:#da5249;
+         font-family:serif;
+         font-size:45px;
+         font-weight:bold;
+         text-shadow:0 2px 4px #404040ac;
+     }   
+      button{
+          background:#ffdc55ac;
+          cursor:pointer;
+          border-radius:8px;
+          width:200px;
+          height:45px;
+          animation:do 1.5s 1s ease-out infinite;
+          font-size:25px;
+          box-shadow:0 2px 4px #404040ac;
+      }  
+      button:active{
+          transform:scale(0.8);
+          box-shadow:none;
+      }
+       @keyframes do{
+         from{transform:none;}
+         to{transform:scale(0.8);}
+      }
+      main{
+      text-align:center;    
+          
+      }
+      #round{
+      position:relative;
+      left:0;
+          animation:go 8s 1s ease-out infinite;
+      }
+      @keyframes go{
+         0%{top:5px;}
+          20%{top:100px;}
+          40%{top:75px;}
+          60%{top:180px;}
+          80%{top:75px;}
+          100%{top:5px;}
+      }
+    </style>
+</head>
+
+<body>
+    <header><i><b style="color:#121212;">Générer</b> votre diagramme</i></header>
+    <main>
+        <p id="round" style="color:#ffdc55ac;font-weight:bold;font-size:25px;margin:0;padding:0">•</p>
+        <br><br><br>
+        <button onclick="window.location.href='generate.html'"
+     style="position:absolute;right:70px;margin:0;padding:0;"   
+        >commencer</button>
+        
+        <br><br><br><br><br>
+        <marquee>suivez l'évolution de vos activités</marquee>
+    </main>
+</body>
+</html>
